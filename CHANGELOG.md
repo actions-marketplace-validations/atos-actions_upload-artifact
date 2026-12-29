@@ -1,3 +1,102 @@
+## [2.2.33](https://github.com/atos-actions/upload-artifact/compare/v2.2.32...v2.2.33) (2026-12-16)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semver from 7.6.0 to 7.8.6 ([#339](https://github.com/atos-actions/upload-artifact/issues/339)) ([6fc9dd8](https://github.com/atos-actions/upload-artifact/commit/6fc9dd890e050e6e58f8a51d85c679e54ab819fc))
+
+## [2.2.32](https://github.com/atos-actions/upload-artifact/compare/v2.2.31...v2.2.32) (2026-12-15)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#338](https://github.com/atos-actions/upload-artifact/issues/338)) ([4759d42](https://github.com/atos-actions/upload-artifact/commit/4759d42ff5147061d0e34bf307eb17027e0cc5dd))
+
+## [2.2.31](https://github.com/atos-actions/upload-artifact/compare/v2.2.30...v2.2.31) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semantic-release from 26.0.1 to 26.0.2 in the semantic-release group across 1 directory ([#337](https://github.com/atos-actions/upload-artifact/issues/337)) ([9a2c1f6](https://github.com/atos-actions/upload-artifact/commit/9a2c1f616f6ab2cf2cb556dc754e603021a76936))
+
+## [2.2.30](https://github.com/atos-actions/upload-artifact/compare/v2.2.29...v2.2.30) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#336](https://github.com/atos-actions/upload-artifact/issues/336)) ([c8a3c93](https://github.com/atos-actions/upload-artifact/commit/c8a3c930944629c85ac39a40edf00387d5108c9d))
+
+## [2.2.29](https://github.com/atos-actions/upload-artifact/compare/v2.2.28...v2.2.29) (2026-12-06)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#334](https://github.com/atos-actions/upload-artifact/issues/334)) ([999a604](https://github.com/atos-actions/upload-artifact/commit/999a6049a892f9ce311c53c6ee93b3787fc75107))
+
+## [2.2.28](https://github.com/atos-actions/upload-artifact/compare/v2.2.27...v2.2.28) (2026-12-02)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump the commitlint group with 2 updates ([#332](https://github.com/atos-actions/upload-artifact/issues/332)) ([661b463](https://github.com/atos-actions/upload-artifact/commit/661b463ef1f2d6d048c2ea079c5337f2a28d9a1b))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#333](https://github.com/atos-actions/upload-artifact/issues/333)) ([6012325](https://github.com/atos-actions/upload-artifact/commit/6012325a460a0a9db404c438ccb9c3dd4cba348a))
+
+## [2.2.27](https://github.com/atos-actions/upload-artifact/compare/v2.2.26...v2.2.27) (2026-11-27)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#331](https://github.com/atos-actions/upload-artifact/issues/331)) ([2fda52f](https://github.com/atos-actions/upload-artifact/commit/2fda52f445fd9a98ca1ef4ec7a333b460bbbd889))
+
+## [2.2.26](https://github.com/atos-actions/upload-artifact/compare/v2.2.25...v2.2.26) (2026-11-23)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#330](https://github.com/atos-actions/upload-artifact/issues/330)) ([04c13ce](https://github.com/atos-actions/upload-artifact/commit/04c13ce9bc382bcc69175576fed70888e955b414))
+
+## [2.2.25](https://github.com/atos-actions/upload-artifact/compare/v2.2.24...v2.2.25) (2026-11-20)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semantic-release from 25.0.9 to 26.0.1 in the semantic-release group across 1 directory ([#329](https://github.com/atos-actions/upload-artifact/issues/329)) ([860dacb](https://github.com/atos-actions/upload-artifact/commit/860dacb33723181a73e5a78b85c4ff5a5c0da356))
+
+## [2.2.24](https://github.com/atos-actions/upload-artifact/compare/v2.2.23...v2.2.24) (2026-11-19)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump fast-uri from 3.1.8 to 3.1.9 ([#326](https://github.com/atos-actions/upload-artifact/issues/326)) ([7cf0550](https://github.com/atos-actions/upload-artifact/commit/7cf0550548a891d3e18325ac2b6d2dd6c0f621e7))
+* **deps-dev:** bump the commitlint group with 2 updates ([#325](https://github.com/atos-actions/upload-artifact/issues/325)) ([cbce677](https://github.com/atos-actions/upload-artifact/commit/cbce6773a810ca4972ddf1d6f72e163c59bd57bf))
+* **deps:** bump the atos-actions group with 3 updates ([#328](https://github.com/atos-actions/upload-artifact/issues/328)) ([15ef4e5](https://github.com/atos-actions/upload-artifact/commit/15ef4e598b99d17f4a977ac3c63a66b8fca31540))
+
+## [2.2.23](https://github.com/atos-actions/upload-artifact/compare/v2.2.22...v2.2.23) (2026-10-18)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump prettier from 3.9.9 to 3.9.10 ([#323](https://github.com/atos-actions/upload-artifact/issues/323)) ([1a6ad8d](https://github.com/atos-actions/upload-artifact/commit/1a6ad8dd4ae626c56359fb48f76e8c258bccb863))
+* **deps:** bump the atos-actions group with 3 updates ([#324](https://github.com/atos-actions/upload-artifact/issues/324)) ([e8cbe22](https://github.com/atos-actions/upload-artifact/commit/e8cbe2206601c5ec3f5627feaf9de5ea8908f736))
+
+## [2.2.22](https://github.com/atos-actions/upload-artifact/compare/v2.2.21...v2.2.22) (2026-10-14)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#322](https://github.com/atos-actions/upload-artifact/issues/322)) ([5fd7a7f](https://github.com/atos-actions/upload-artifact/commit/5fd7a7ff0b8313f56fef083f9b527561bd490ba9))
+
+## [2.2.21](https://github.com/atos-actions/upload-artifact/compare/v2.2.20...v2.2.21) (2026-10-12)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump prettier from 3.9.6 to 3.9.8 ([#318](https://github.com/atos-actions/upload-artifact/issues/318)) ([88b051e](https://github.com/atos-actions/upload-artifact/commit/88b051e1798016bed89182b2c39984ccd85976e6))
+* **deps-dev:** bump prettier from 3.9.8 to 3.9.9 ([#320](https://github.com/atos-actions/upload-artifact/issues/320)) ([811220e](https://github.com/atos-actions/upload-artifact/commit/811220e794c683eb32ce6c8c4195e9f96235bdc0))
+* **deps-dev:** bump the commitlint group with 2 updates ([#319](https://github.com/atos-actions/upload-artifact/issues/319)) ([61eab4c](https://github.com/atos-actions/upload-artifact/commit/61eab4c9f328439c0a0e878309a3fb0b276c6bd9))
+* **deps:** bump handlebars from 4.7.9 to 4.7.10 ([#321](https://github.com/atos-actions/upload-artifact/issues/321)) ([7267bc0](https://github.com/atos-actions/upload-artifact/commit/7267bc0229ba22258b2e62553be0c0fe4734cbec))
+
+## [2.2.20](https://github.com/atos-actions/upload-artifact/compare/v2.2.19...v2.2.20) (2026-09-17)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#317](https://github.com/atos-actions/upload-artifact/issues/317)) ([509f710](https://github.com/atos-actions/upload-artifact/commit/509f7100d7cd18297979243cbabf573402693783))
+
+## [2.2.19](https://github.com/atos-actions/upload-artifact/compare/v2.2.18...v2.2.19) (2026-09-13)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump fast-uri from 3.1.5 to 3.1.7 ([#315](https://github.com/atos-actions/upload-artifact/issues/315)) ([ba379dc](https://github.com/atos-actions/upload-artifact/commit/ba379dcbceae5900096f06a909a7e8bd539bba1a))
+* **deps-dev:** bump the commitlint group across 1 directory with 2 updates ([#314](https://github.com/atos-actions/upload-artifact/issues/314)) ([9083ff0](https://github.com/atos-actions/upload-artifact/commit/9083ff0c68ab416b4ff835c38967bad80857b2c4))
+* **deps:** bump js-yaml from 4.3.1 to 4.3.2 ([#316](https://github.com/atos-actions/upload-artifact/issues/316)) ([80daa7a](https://github.com/atos-actions/upload-artifact/commit/80daa7ab1dd75fb9c538118254e85fbf40e61ae9))
+
 ## [2.2.18](https://github.com/atos-actions/upload-artifact/compare/v2.2.17...v2.2.18) (2026-08-16)
 
 ### Dependencies and Other Build Updates
